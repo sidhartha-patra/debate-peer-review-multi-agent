@@ -1,0 +1,8 @@
+services:
+  debate-peer-review-multi-agent:
+    build:
+      context: .
+    ports:
+      - "8000:8000"
+    environment:
+      DEBATE_PEER_REVIEW_MULTI_AGENT_ENVIRONMENT: container

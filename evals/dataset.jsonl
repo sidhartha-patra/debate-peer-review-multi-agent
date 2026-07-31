@@ -1,0 +1,3 @@
+{"id":"consensus","prompt":"Review a proposal to add structured logging to a deployment API.","expected_status":"completed","expected_substrings":["consensus"],"auto_approve":false}
+{"id":"dissent","prompt":"Review a proposal to skip tests and remove safety checks for speed.","expected_status":"completed","expected_substrings":["explicit dissent"],"auto_approve":false}
+{"id":"export","prompt":"Review a proposal to add audit logging and export the verdict.","expected_status":"completed","expected_substrings":["exported to"],"auto_approve":true}
